@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oladeji Enoch Victor — Python & Web Developer</title>
+    <meta name="description" content="Portfolio of Oladeji Enoch Victor: Python and web developer, writer, photographer and filmmaker from Nigeria. Live projects, code and contact." />
+    <meta name="theme-color" content="#100f13" />
+    <meta property="og:title" content="Oladeji Enoch Victor — Python & Web Developer" />
+    <meta property="og:description" content="Live projects, code and contact." />
+    <meta property="og:image" content="assets/img/lead-triage.webp" />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#work">Skip to projects</a>
+
+    <header class="site-header">
+      <a class="logo" href="#top" aria-label="Back to top">OE</a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-solid btn-sm" href="#contact">Let's talk</a>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-grid wrap">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Abuja, Nigeria · open to remote work</p>
+            <h1>
+              Oladeji Enoch Victor.
+              <span class="hero-line">I build <em id="role" data-roles="useful web apps|Python tools|calm interfaces|things people use">useful web apps</em></span>
+            </h1>
+            <p class="lede">
+              Cyber Security Science graduate turned Python and web developer. I make small, honest products that remove friction from someone's day, and I write, speak, shoot photos and cut film when I'm away from the screen.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-solid" href="#work">See my work</a>
+              <a class="btn btn-ghost" href="https://github.com/Evee001" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+          <figure class="hero-portrait">
+            <img src="assets/img/portrait.webp" alt="Portrait of Oladeji Enoch Victor" width="440" height="440" />
+            <figcaption>Writer · Speaker · Developer · Athlete</figcaption>
+          </figure>
+        </div>
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span>Python</span><span>Flask</span><span>JavaScript</span><span>React</span><span>TypeScript</span><span>Pandas</span><span>NumPy</span><span>APIs</span><span>Web scraping</span><span>Vercel</span><span>Supabase</span><span>Security-minded</span>
+            <span>Python</span><span>Flask</span><span>JavaScript</span><span>React</span><span>TypeScript</span><span>Pandas</span><span>NumPy</span><span>APIs</span><span>Web scraping</span><span>Vercel</span><span>Supabase</span><span>Security-minded</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="work" class="section wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Selected work · <span id="projectCount">00</span> projects</p>
+            <h2>Things I've built <em>and shipped</em></h2>
+          </div>
+          <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+        </div>
+        <div class="grid" id="projectGrid"></div>
+      </section>
+
+      <!-- GitHub-only tools -->
+      <section id="lab" class="section wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">From the lab</p>
+            <h2>Smaller tools <em>on GitHub</em></h2>
+          </div>
+        </div>
+        <ul class="lab-list" id="labList"></ul>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section wrap about">
+        <figure class="about-photo reveal">
+          <img src="assets/img/about.webp" alt="Enoch in a cap, looking down, in front of a wall of photographs" loading="lazy" width="800" height="910" />
+        </figure>
+        <div class="about-copy">
+          <p class="eyebrow">The person behind it</p>
+          <h2>Equal parts screen <em>and outdoors</em></h2>
+          <p>
+            I care less about clever code than about screens people can use without a manual. Most of the real work happens before the first line gets written: deciding what a page needs to do, and everything it can leave out.
+          </p>
+          <p>
+            I studied Cyber Security Science at the Federal University of Technology Minna, where my research looked at AI-based fraud detection. That's why the things I build keep keys on the server and validate what comes in.
+          </p>
+          <div class="disciplines">
+            <div class="reveal">
+              <span class="d-num">01</span>
+              <h3>Development</h3>
+              <p>Python and Flask, React and TypeScript, or a plain HTML file when that's honestly the better answer.</p>
+            </div>
+            <div class="reveal">
+              <span class="d-num">02</span>
+              <h3>Photography</h3>
+              <p>Mostly black and white. It strips a scene down to shape, contrast and gesture, which is where the story usually is.</p>
+            </div>
+            <div class="reveal">
+              <span class="d-num">03</span>
+              <h3>Film</h3>
+              <p>Three deliberate cuts over twelve clever ones. Footage that still holds up on the third watch.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section wrap contact">
+        <p class="eyebrow">Contact</p>
+        <h2 class="contact-title">Have something worth <em>building?</em></h2>
+        <p class="lede">I reply within a couple of days. Roles, freelance work, or just a good idea, all welcome.</p>
+        <ul class="contact-list" id="contactList"></ul>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <span>© <span id="year"></span> Oladeji Enoch Victor</span>
+      <span>Built by hand, hosted on Vercel</span>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
